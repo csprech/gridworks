@@ -1,0 +1,8 @@
+:root { color: #f7f7f3; background: #101114; font-family: Arial, Helvetica, sans-serif; }
+* { box-sizing: border-box; }
+body { margin: 0; min-width: 320px; }
+button, input { font: inherit; }
+.app-shell { min-height: 100dvh; display: grid; align-content: center; padding: clamp(24px, 6vw, 96px); }
+.eyebrow { font: 11px/1.2 ui-monospace, SFMono-Regular, Menlo, monospace; letter-spacing: .08em; text-transform: uppercase; color: #9cbaff; }
+h1 { margin: 16px 0 8px; max-width: 650px; font-size: clamp(48px, 9vw, 128px); line-height: .82; letter-spacing: -.095em; }
+.intro { margin: 0; color: #b9bbbd; font-size: 18px; }
